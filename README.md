@@ -147,6 +147,6 @@ Building SaaS tools that solve real-world problems.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24,30&height=140&section=footer&animation=twinkling" width="100%" alt="footer" />
 
-<sub>🚀 Designed & Maintained by <b>Ashiwani Kumar</b></sub>
+<sub>🚀 Designed & Maintained by <br>Mr. Ashiwani Kumar</b></sub>
 
 </div>
